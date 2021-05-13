@@ -6,3 +6,21 @@ PlanLibre uses a **timeline**, a **"Kanban"** like view, can produce **reports**
 
 You can also export project datas to standard **agendas** and **Trello®** online services.
 
+**Home screen**
+
+![Home screen](https://nsa40.casimages.com/img/2021/05/13/210513113517524993.png)
+
+**Timeline**
+
+![Timeline](https://nsa40.casimages.com/img/2021/05/13/210513113659463359.png)
+
+**Ressources assignments**
+
+![Assignments](https://nsa40.casimages.com/img/2021/05/13/210513113915226781.png)
+
+**Kaban/SCRUM® table**
+
+![Kanban](https://nsa40.casimages.com/img/2021/05/13/210513114146217736.png)
+
+
+
