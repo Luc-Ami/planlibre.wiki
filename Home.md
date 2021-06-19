@@ -23,11 +23,11 @@ Indeed, you can find tutorials, manuals, export/import file here in /docs direct
 
 **Timeline**
 
-![Timeline](https://nsa40.casimages.com/img/2021/05/13/210513113659463359.png)
+![Timeline](https://nsa40.casimages.com/img/2021/06/19/210619101648788954.png)
 
 **Ressources assignments**
 
-![Assignments](https://nsa40.casimages.com/img/2021/05/13/210513113915226781.png)
+![Assignments](https://nsa40.casimages.com/img/2021/06/19/210619101813922902.png)
 
 **Kaban/SCRUM® table**
 
