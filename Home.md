@@ -7,6 +7,8 @@ PlanLibre uses a **timeline**, a **"Kanban"** like view, can produce **reports**
 
 You can also export project datas to standard **agendas** and **Trello®** online services.
 
+Here is the link to complete english manual (near 100 pages, be patient): [manual](https://github.com/Luc-Ami/PlanLibre/blob/master/docs/planlibre_manual_english.pdf)
+
 You can find 3 tutorials here :
 - a very basic tutorial : [cooking](https://github.com/Luc-Ami/PlanLibre/blob/master/docs/project_tatin_pie_english.pdf)
 - an intermediate level tutorial - a famous break-in (!) [tutorial](https://github.com/Luc-Ami/PlanLibre/blob/master/docs/project_break-in-paradise_sewers-1976.pdf)
